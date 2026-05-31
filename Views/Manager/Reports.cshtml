@@ -1,0 +1,57 @@
+@{
+    ViewData["Title"] = "Reports";
+}
+
+<h2 class="mb-4">?? Reports <span class="badge bg-warning text-dark">Manager+</span></h2>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary">
+            <div class="card-body text-center">
+                <h3>1,240</h3>
+                <p class="mb-0">Total Visits</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-success">
+            <div class="card-body text-center">
+                <h3>87%</h3>
+                <p class="mb-0">Uptime</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning">
+            <div class="card-body text-center">
+                <h3>42</h3>
+                <p class="mb-0">Open Issues</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-danger">
+            <div class="card-body text-center">
+                <h3>3</h3>
+                <p class="mb-0">Critical Alerts</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">Recent Activity</div>
+    <div class="card-body p-0">
+        <table class="table table-striped mb-0">
+            <thead class="table-dark">
+                <tr><th>Date</th><th>Event</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>2025-01-15</td><td>Deployment v2.1</td><td><span class="badge bg-success">Success</span></td></tr>
+                <tr><td>2025-01-14</td><td>DB Backup</td><td><span class="badge bg-success">Success</span></td></tr>
+                <tr><td>2025-01-13</td><td>Security Scan</td><td><span class="badge bg-warning text-dark">Warning</span></td></tr>
+                <tr><td>2025-01-12</td><td>Load Test</td><td><span class="badge bg-success">Success</span></td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>

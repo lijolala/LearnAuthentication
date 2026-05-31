@@ -1,0 +1,48 @@
+@model MultiPersonaApp.Models.LoginViewModel
+@{
+    ViewData["Title"] = "Login";
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - MultiPersonaApp</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body class="bg-light">
+<div class="container">
+    <div class="row justify-content-center mt-5">
+        <div class="col-md-5">
+            <div class="card shadow">
+                <div class="card-header bg-dark text-white text-center">
+                    <h4 class="mb-0">?? MultiPersona Login</h4>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Login" method="post">
+                        <input type="hidden" asp-for="ReturnUrl" />
+                        <div asp-validation-summary="All" class="alert alert-danger" role="alert"></div>
+                        <div class="mb-3">
+                            <label asp-for="Username" class="form-label"></label>
+                            <input asp-for="Username" class="form-control" placeholder="Enter username" autofocus />
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Password" class="form-label"></label>
+                            <input asp-for="Password" type="password" class="form-control" placeholder="Enter password" />
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-dark">Login</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="card-footer text-muted small">
+                    <strong>Demo Credentials:</strong><br />
+                    admin / admin123 &nbsp;|&nbsp; manager / manager123 &nbsp;|&nbsp; user / user123
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

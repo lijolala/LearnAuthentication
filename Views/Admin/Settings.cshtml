@@ -1,0 +1,38 @@
+@{
+    ViewData["Title"] = "System Settings";
+}
+
+<h2 class="mb-4">?? System Settings <span class="badge bg-danger">Admin Only</span></h2>
+
+<div class="row g-3">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">Application Settings</div>
+            <div class="card-body">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Auth Mode</span><span class="badge bg-secondary">Cookie</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Session Timeout</span><span class="badge bg-secondary">1 hour</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Authorization Config</span><span class="badge bg-success">authorization.json</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">Role Summary</div>
+            <div class="card-body">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><span class="badge bg-danger me-2">Admin</span>Full access to all features</li>
+                    <li class="list-group-item"><span class="badge bg-warning text-dark me-2">Manager</span>Dashboard, Reports, Content</li>
+                    <li class="list-group-item"><span class="badge bg-info text-dark me-2">User</span>Content only</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>

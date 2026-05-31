@@ -1,0 +1,25 @@
+@{
+    ViewData["Title"] = "Content";
+}
+
+<h2 class="mb-4">?? Content <span class="badge bg-info text-dark">All Users</span></h2>
+
+<div class="row g-3">
+    @for (int i = 1; i <= 6; i++)
+    {
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-header">Article #@i</div>
+                <div class="card-body">
+                    <h5 class="card-title">Sample Content Title @i</h5>
+                    <p class="card-text text-muted">
+                        This is a sample content article available to all authenticated users regardless of their role.
+                    </p>
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">Published: Jan @i, 2025</small>
+                </div>
+            </div>
+        </div>
+    }
+</div>

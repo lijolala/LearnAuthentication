@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Manager Panel";
+}
+
+<h2 class="mb-4">?? Manager Panel <span class="badge bg-warning text-dark">Manager+</span></h2>
+
+<div class="row g-3">
+    <div class="col-md-6">
+        <div class="card border-warning">
+            <div class="card-header bg-warning">Team Overview</div>
+            <div class="card-body">
+                <p>Manage your team's progress and assignments.</p>
+                <ul>
+                    <li>Active Projects: <strong>5</strong></li>
+                    <li>Pending Reviews: <strong>3</strong></li>
+                    <li>Team Members: <strong>12</strong></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card border-warning">
+            <div class="card-header bg-warning">Quick Actions</div>
+            <div class="card-body">
+                <a asp-action="Reports" class="btn btn-warning mb-2 d-block">?? View Reports</a>
+                <a asp-controller="Content" asp-action="Index" class="btn btn-outline-warning d-block">?? View Content</a>
+            </div>
+        </div>
+    </div>
+</div>

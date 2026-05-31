@@ -1,0 +1,36 @@
+{
+  "Users": [
+    {
+      "Username": "admin",
+      "Password": "admin123",
+      "Role": "Admin"
+    },
+    {
+      "Username": "manager",
+      "Password": "manager123",
+      "Role": "Manager"
+    },
+    {
+      "Username": "user",
+      "Password": "user123",
+      "Role": "User"
+    }
+  ],
+  "RolePermissions": {
+    "Admin": [
+      "ViewDashboard",
+      "ManageUsers",
+      "ViewReports",
+      "ManageSettings",
+      "ViewContent"
+    ],
+    "Manager": [
+      "ViewDashboard",
+      "ViewReports",
+      "ViewContent"
+    ],
+    "User": [
+      "ViewContent"
+    ]
+  }
+}
